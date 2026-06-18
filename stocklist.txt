@@ -1,0 +1,9 @@
+# GEXAnalytics watchlist
+# One ticker symbol per line. Lines starting with '#' are comments; blank lines ignored.
+# Edit freely — the daemon re-reads this file at the start of every run.
+
+SPY
+QQQ
+AAPL
+NVDA
+TSLA

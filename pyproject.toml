@@ -1,0 +1,18 @@
+[project]
+name = "gexanalytics"
+version = "0.1.0"
+description = "Options Gamma Exposure (GEX) monitoring & regime-switch detection daemon"
+requires-python = ">=3.12"
+dependencies = [
+    "yfinance>=0.2.40",
+    "numpy>=1.26",
+    "pandas>=2.0",
+    "pandas-market-calendars>=4.0",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
+
+[tool.setuptools.packages.find]
+include = ["gexanalytics*"]
